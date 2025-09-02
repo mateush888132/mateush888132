@@ -1,23 +1,30 @@
-<div dsplay="inline-block">
- <h1 align="left">Mateus Henrique </h1>
-  <a href="https://www.linkedin.com/in/mateus-lima-49663a206/">
-    <img width="60px" src="https://cdn-icons-png.freepik.com/512/3991/3991775.png?ga=GA1.1.111822682.1742532781" alt="linkedin" style="vertical-align:top;">
+<div style="display: inline-block; vertical-align: top;">
+  <h1 align="left">Mateus Henrique</h1>
+  <a href="https://www.linkedin.com/in/mateus-lima-49663a206/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" style="vertical-align:top; margin-left:10px;"/>
   </a>
 </div>
 
-Hello World!, tenho 22 anos atualmente estou estudando Análise e desenvolvimento de sistemas e busco me aprimorar em back-end.
+Hello World! Tenho 22 anos, atualmente estou estudando Análise e Desenvolvimento de Sistemas e busco me aprimorar em back-end.
 
-<h1>Tecnologias e Ferramentas</h1>
-
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" title = "HTML5"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" title = "CSS3"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title = "JAVASCRIPT"/></code>
-<code><img width="40px" src="https://github.com/devicons/devicon/blob/v2.16.0/icons/csharp/csharp-original.svg" title = "CSHARP"/></code>
-<code><img width="40px" src="https://github.com/devicons/devicon/blob/v2.16.0/icons/python/python-original.svg" title = "PYTHON"/></code>
-<br>
-<br>
 <br>
 
-<a href="https://github.com/mateush888132">
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=mateush888132&show_icons=true&theme=radical"/>
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=mateush888132&show_icons=true&theme=transparent"/>
+### Tecnologias e Ferramentas
+<div style="display: flex; align-items: flex-start; gap: 10px;">
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python"/>
+</div>
+
+<br>
+<br>
+
+<h3 align="center">Estatísticas do GitHub</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mateush888132&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" alt="Estatísticas de Mateus Henrique no GitHub"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateush888132&layout=compact&langs_count=7&theme=github_dark" alt="Linguagens Mais Usadas por Mateus Henrique"/>
+</p>
