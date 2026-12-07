@@ -5,26 +5,25 @@
   </a>
 </div>
 
-Hello World! Tenho 22 anos, atualmente estou estudando Análise e Desenvolvimento de Sistemas e busco me aprimorar em back-end.
+Mateus Henrique, estudante de Análise e Desenvolvimento de Sistemas na UNISANTOS (conclusão prevista para 2027), buscando oportunidade de estágio, trainee ou posição júnior em QA/Qualidade de Software, Suporte Técnico/TI, Atendimento ao Cliente ou Customer Success. Experiência anterior de mais de 4 anos como Inspetor Pleno com controle de qualidade, verificação de conformidade e identificação de desvios. São Vicente - SP.
 
 <br>
 
 ### Tecnologias e Ferramentas
+
 <div style="display: flex; align-items: flex-start; gap: 10px;">
-  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5"/>
-  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3"/>
-  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript"/>
-  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#"/>
-  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" alt="HTML5"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" alt="CSS3"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#" alt="C#"/>
+  <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python"/>
 </div>
 
-<br>
-<br>
+PHP • Flask • SQL • Git/GitHub
 
-<h3 align="center">Estatísticas do GitHub</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mateush888132&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" alt="Estatísticas de Mateus Henrique no GitHub"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateush888132&layout=compact&langs_count=7&theme=github_dark" alt="Linguagens Mais Usadas por Mateus Henrique"/>
-</p>
+### Projetos principais
+
+- [Concurso](https://github.com/mateush888132/Concurso) — Aplicativo para estudar para concursos.
+- [Pokedex](https://github.com/mateush888132/Pokedex) — Projeto de Pokedex para praticar HTML, CSS e JavaScript.
+- [Gerador-de-Senha-Forte-](https://github.com/mateush888132/Gerador-de-Senha-Forte-) — Um gerador de senhas fortes para ajudar usuários.
+- [Projeto_Conversor_de_Moedas](https://github.com/mateush888132/Projeto_Conversor_de_Moedas) — Sistema que usa API para converter diversas moedas.
