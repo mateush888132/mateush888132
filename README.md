@@ -23,7 +23,7 @@ PHP • Flask • SQL • Git/GitHub
 
 ### Projetos principais
 
-- [Concurso](https://github.com/mateush888132/Concurso) — Aplicativo para estudar para concursos.
-- [Pokedex](https://github.com/mateush888132/Pokedex) — Projeto de Pokedex para praticar HTML, CSS e JavaScript.
 - [Gerador-de-Senha-Forte-](https://github.com/mateush888132/Gerador-de-Senha-Forte-) — Um gerador de senhas fortes para ajudar usuários.
+- [Pokedex](https://github.com/mateush888132/Pokedex) — Projeto de Pokedex para praticar HTML, CSS e JavaScript.
 - [Projeto_Conversor_de_Moedas](https://github.com/mateush888132/Projeto_Conversor_de_Moedas) — Sistema que usa API para converter diversas moedas.
+- [Chat](https://github.com/mateush888132/Chat) — Projeto de chatbot com frontend.
